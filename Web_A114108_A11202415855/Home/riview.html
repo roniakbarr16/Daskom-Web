@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Homepage - Selamat Datang</title>
+    <link rel="stylesheet" href="/Home/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo">
+          <a href="https://dinus.ac.id/" target="_blank">
+            <img src="/img/Logo-Web-Udinus-Putih.png" alt="Logo" />
+          </a>
+        </div>
+        <nav>
+          <ul class="nav-links">
+            <li>
+              <a href="/index.html"
+                >Home <i class="fa fa-chevron-down"></i
+              ></a>
+              <ul class="dropdown">
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/Home/news.html">News</a></li>
+                <li><a href="/Home/riview.html">Reviews</a></li>
+              </ul>
+            </li>
+            <li></li>
+            <li>
+              <a href="/Article/artikel1.html"
+                >Article <i class="fa fa-chevron-down"></i
+              ></a>
+              <ul class="dropdown">
+                <li><a href="/Article/artikel1.html">Article I</a></li>
+                <li><a href="/Article/artikel2.html">Article II</a></li>
+                <li><a href="/Article/artikel3.html">Article III</a></li>
+                <li><a href="/Article/artikel4.html">Article IV</a></li>
+                <li><a href="/Article/artikel5.html">Article V</a></li>
+                <li><a href="/Article/artikel6.html">Article VI</a></li>
+              </ul>
+            </li>
+            <li></li>
+            <li>
+              <a href="/Buku Tamu/bukutamu.html"
+                >Buku Tamu <i class="fa fa-chevron-down"></i
+              ></a>
+            </li>
+            <li></li>
+            <li>
+              <a href="#about-me"
+                >About Me <i class="fa fa-chevron-down"></i
+              ></a>
+              <ul class="dropdown">
+                <li><a href="/About Me/roni.html">Roni</a></li>
+                <li><a href="/About Me/rama.html">Rama</a></li>
+                <li><a href="/About Me/ikhsan.html">Ikhsan</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="welcome-section">
+        <h1>Review Website</h1>
+        <p>
+          Kami ingin mendengar pendapat Kamu tentang website ini. Silakan isi
+          form di bawah ini ya.
+        </p>
+
+        <form class="contact-form" action="/submit-review" method="POST">
+          <label for="name">Nama:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Masukkan nama Kamu"
+            required
+          />
+
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Masukkan email Kamu"
+            required
+          />
+
+          <label for="review">Review:</label>
+          <textarea
+            id="review"
+            name="review"
+            rows="5"
+            placeholder="Tuliskan pendapat Kamu"
+            required
+          ></textarea>
+
+          <label for="rating">Rating:</label>
+          <select id="rating" name="rating" required>
+            <option value="">-- Pilih Rating --</option>
+            <option value="1">1 - Sangat Buruk</option>
+            <option value="2">2 - Buruk</option>
+            <option value="3">3 - Cukup</option>
+            <option value="4">4 - Baik</option>
+            <option value="5">5 - Sangat Baik</option>
+          </select>
+
+          <button type="submit">Kirim Review</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
